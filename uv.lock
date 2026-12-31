@@ -2116,14 +2116,15 @@ wheels = [
 
 [[package]]
 name = "wemake-python-styleguide"
-version = "1.8.1"
+version = "1.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "flake8" },
     { name = "pygments" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0f/89/9b0637ac41f0d90ac1236ff8dacd887e0f8e3a9853abfd51e2a1319c215a/wemake_python_styleguide-1.8.1.tar.gz", hash = "sha256:a217caaf1cffe2d1168b13c405a204e82fe6c1bfc9f7d0b125dd4ce16624bc5f", size = 163479, upload-time = "2026-09-12T07:17:25.229Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/28/e1/73b4a4a8f28fa4800e75010f7bea1aea2beb2583e145642269a9238e177e/wemake_python_styleguide-1.9.1.tar.gz", hash = "sha256:570cc75d235aef7380a0bc3c7dc9e91204626e8a6fba4f3258e839fe55c5b294", size = 167305, upload-time = "2026-12-14T10:44:17.4Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/79/9f/c953aab9187aa58669829607791731e5f3aa4b1d2b8d8051baa49dda44df/wemake_python_styleguide-1.8.1-py3-none-any.whl", hash = "sha256:811355a393536583236fa25409dc639809c1bd209f66dab012eb15e9f589784e", size = 227803, upload-time = "2026-09-12T07:17:26.397Z" },
+    { url = "https://files.pythonhosted.org/packages/69/86/6ba170f6ddcbe070f2defb15d20400ff0b7681e39670a67e26c2de754a62/wemake_python_styleguide-1.9.1-py3-none-any.whl", hash = "sha256:ced307f6f466bf4d4c83f023c4745ff590a571a000e642ce18102ab91fe5b1b2", size = 233305, upload-time = "2026-12-14T10:44:18.488Z" },
 ]
